@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aponos — le secrétaire personnel de votre foyer</title>
-<meta name="description" content="Aponos range vos papiers, suit les dépenses et les ressources de votre foyer, et prépare vos courriers et CV. Sur votre ordinateur Windows, avec une copie en lecture sur Android.">
+<title>Un pli d’avance — le secrétaire personnel de votre foyer</title>
+<meta name="description" content="L’appli range vos papiers, suit les dépenses et les ressources de votre foyer, et prépare vos courriers et CV. Sur votre ordinateur Windows, avec une copie en lecture sur Android.">
 <meta name="robots" content="noindex,nofollow"><!-- phase de test : page non référencée. À retirer au lancement public. -->
 <meta name="color-scheme" content="light dark">
-<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=9">
-<link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=9">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=9">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png?v=10">
+<link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png?v=10">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=10">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -299,7 +299,7 @@ footer .links a{margin-right:16px}
 }
 @media (prefers-reduced-motion:reduce){.js .view.on{animation:none}.btn,.space,.band .btn::after{transition:none}}
 
-/* prototype : ce qu’Aponos prépare */
+/* prototype : ce que l’appli prépare */
 .prep{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .pcard{position:relative;display:grid;grid-template-rows:auto auto 1fr auto;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px 24px 22px;box-shadow:var(--shadow)}
 .pcard .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--green-s);color:var(--green-d)}
@@ -379,17 +379,10 @@ body{background-image:none}
 .lic3>div.on em{background:var(--amber);color:#14264f}
 @media(max-width:860px){.lic3{grid-template-columns:1fr}}
 /* mot-symbole : lettres bleu nuit, « o » bleu (vert dans Ressources), feuille couleur du fond */
-:root{--wm-ink:#124074;--wm-o:#2a7bc4;--wm-leaf:#f3f6fc}
-:root[data-theme="dark"]{--wm-ink:#e6efff;--wm-o:#6eadf2;--wm-leaf:#071226}
-:root[data-space="res"]{--wm-o:#169a70}
-:root[data-theme="dark"][data-space="res"]{--wm-o:#52d6a4}
-.wm .lt{fill:var(--wm-ink);stroke:var(--wm-ink)}
-.wm .dsc{fill:var(--wm-o)}.wm .ring{stroke:var(--wm-o)}
-.wm .fl{fill:var(--wm-leaf)}.wm .fl2{fill:var(--wm-ink)}
-footer .wm{--wm-ink:#e6efff;--wm-o:#6eadf2;--wm-leaf:#081733}
-:root[data-theme="dark"] footer .wm{--wm-leaf:#040b1a}
-:root[data-space="res"] footer .wm{--wm-o:#52d6a4}
-.brand .wm{filter:none;height:25px}.brand .em{width:38px;border-radius:10px}
+:root{--wl0:#2458c9;--wl1:#123c94;--wl2:#0a2767}
+:root[data-theme="dark"],footer .wm{--wl0:#fff;--wl1:#e8f1fd;--wl2:#c6dcf6}
+@media (max-width:480px){header .brand .em{display:none}header .brand .wm{height:21px!important}header .toutes{font-size:14px;gap:5px}header .toutes img{width:22px;height:22px}.bar{gap:6px 4px}}
+.brand .wm{filter:none;height:31px;margin-top:4px}.brand .em{width:38px;border-radius:10px}
 h1,h2,h3{letter-spacing:-.03em}
 h2{font-weight:600;font-size:clamp(30px,4vw,46px);line-height:1.08}
 .eyebrow{color:var(--blue);letter-spacing:.16em;display:inline-flex;align-items:center;gap:10px}
@@ -495,8 +488,7 @@ nav.tabs a.btn,nav.tabs a.btn[aria-current="page"]{color:#fff;outline:0;backgrou
 footer{margin-top:100px;padding:46px 0 54px;border-top:0;background:#081733;color:rgba(234,241,255,.72)}
 :root[data-theme="dark"] footer{background:#040b1a}
 footer .row{align-items:center}
-.fbrand{display:inline-flex;margin-right:auto}.fbrand .wm{height:24px;width:auto}
-.wm.f .s0{stop-color:#c4dbff}.wm.f .s1{stop-color:#8db8ff}.wm.f .s2{stop-color:#6fe0b0}
+.fbrand{display:inline-flex;margin-right:auto}.fbrand .wm{height:32px;width:auto}
 
 /* vitrine, téléphone : panneaux colorés plus riches */
 :root[data-theme="dark"] .show .wbox,:root[data-theme="dark"] .phones::before{background:radial-gradient(70% 55% at 16% 0%,rgba(255,255,255,.1),transparent 70%),var(--stg)}
@@ -569,6 +561,7 @@ header.top::before{content:"";position:absolute;inset:0 0 auto;height:5px;backgr
 .nuit a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 /* En-tête resserré : accroche, bouton et début de la capture dès le premier écran */
 .hero2{padding-top:26px}.hero2 h1{font-size:clamp(32px,4.1vw,54px);line-height:1.08;margin:12px 0 10px}
+.hero2 .sig{font:600 clamp(18px,1.9vw,24px)/1.3 Poppins,Inter,sans-serif;color:#ffe3a6;margin:0 0 10px}
 .hero2 .lead{max-width:50em;font-size:clamp(16px,1.3vw,18.5px);line-height:1.5}
 .hero2 .cta{margin:18px 0 12px}.hero2 .cta .btn{min-height:50px;padding:0 26px;font-size:16.5px}
 .licnote{max-width:none}.hstage{margin-top:26px}
@@ -675,7 +668,7 @@ body{position:relative;isolation:isolate}
 
 <header class="top">
   <div class="wrap bar">
-    <a class="brand" href="#accueil" aria-label="Aponos, accueil"><img class="em" src="img/aponos-emblem.png?v=9" alt=""><svg class="wm" viewBox="-60 -60 4112 1380" role="img" aria-label="Aponos"><g transform="translate(255.8,298.0) scale(9.4902)"><path d="M4 70 L36 6 L68 70" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--wm-ink)"/><path d="M14 54 H58" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--wm-ink)"/><path d="M87 30 V96" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--wm-ink)"/><circle cx="107" cy="50" r="20" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--wm-ink)"/><circle cx="162" cy="50" r="20" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--wm-ink)"/><path d="M205 30 V70 M205 52 C205 36 215 30 227 30 C239 30 247 38 247 52 V70" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--wm-ink)"/><circle cx="290" cy="50" r="20" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--wm-ink)"/><path d="M359 38 C355 32 349 30 343 30 C333 30 328 36 328 41 C328 48 335 50 344 52 C353 54 360 57 360 63 C360 68 353 70 345 70 C338 70 331 68 328 62" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" style="stroke:var(--wm-ink)"/><path d="M36 38 V48" stroke="#3fb27a" stroke-width="1.9" stroke-linecap="round" fill="none"/><path d="M36.00 33.50C33.03 31.17 33.18 28.33 36.00 27.04C38.82 28.33 38.97 31.17 36.00 33.50ZM36.00 33.50C36.53 29.76 39.06 28.47 41.59 30.27C41.89 33.36 39.50 34.91 36.00 33.50ZM36.00 33.50C39.50 32.09 41.89 33.64 41.59 36.73C39.06 38.53 36.53 37.24 36.00 33.50ZM36.00 33.50C38.97 35.83 38.82 38.67 36.00 39.96C33.18 38.67 33.03 35.83 36.00 33.50ZM36.00 33.50C35.47 37.24 32.94 38.53 30.41 36.73C30.11 33.64 32.50 32.09 36.00 33.50ZM36.00 33.50C32.50 34.91 30.11 33.36 30.41 30.27C32.94 28.47 35.47 29.76 36.00 33.50Z" fill="#ffc344"/><circle cx="36" cy="33.5" r="2.58" fill="#ee7a12"/><circle cx="36" cy="33.5" r="0.97" fill="#ffeeb0"/></g></svg></a>
+    <a class="brand" href="#accueil" aria-label="Un pli d’avance, accueil"><img class="em" src="img/aponos-emblem.png?v=10" alt=""><svg class="wm" viewBox="0 -4 714 108" role="img" aria-label="Un pli d’avance"><defs><linearGradient id="ENLET" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="108"><stop offset="0" style="stop-color:var(--wl0)"/><stop offset=".6" style="stop-color:var(--wl1)"/><stop offset="1" style="stop-color:var(--wl2)"/></linearGradient><linearGradient id="ENOR1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3a31c"/><stop offset="1" stop-color="#d97f0a"/></linearGradient><linearGradient id="ENOR2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f5a81f"/><stop offset="1" stop-color="#ffd25a"/></linearGradient></defs><g fill="none" stroke="url(#ENLET)" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(10.0 0)" d="M0 8 V46 A24 24 0 0 0 48 46 V8"/><path transform="translate(85.0 0)" d="M0 30 V70 M0 49.5 A19.5 19.5 0 0 1 39 49.5 V70"/><path transform="translate(168.0 0)" d="M0 30 V94 M20.5 29.5 A20.5 20.5 0 1 1 20.49 29.5 Z"/><path transform="translate(229.0 0)" d="M0 6 V70"/><path transform="translate(256.0 0)" d="M0 30 V70"/><path d="M256.0 11 v.01" stroke-width="15.2"/><path transform="translate(300.0 0)" d="M20.5 29.5 A20.5 20.5 0 1 1 20.49 29.5 Z M41 6 V70"/><path d="M360.5 7 C360.5 12 359.0 16 355.5 19.5"/><path transform="translate(372.0 0)" d="M20.5 29.5 A20.5 20.5 0 1 1 20.49 29.5 Z M41 30 V70"/><path transform="translate(488.0 0)" d="M20.5 29.5 A20.5 20.5 0 1 1 20.49 29.5 Z M41 30 V70"/><path transform="translate(556.0 0)" d="M0 30 V70 M0 49.5 A19.5 19.5 0 0 1 39 49.5 V70"/><path transform="translate(614.0 0)" d="M35.25 35.76 A20.5 20.5 0 1 0 35.25 64.24"/><path transform="translate(664.0 0)" d="M0.5 50 H41 M41.00 50.00 A20.5 20.5 0 1 0 31.36 67.38"/></g><path d="M432.0 44.0 L448.0 68.5" stroke="url(#ENOR1)" stroke-width="13.9" stroke-linecap="round" fill="none"/><path d="M448.0 68.5 L479.0 16.0" stroke="url(#ENOR2)" stroke-width="13.9" stroke-linecap="round" fill="none"/></svg></a>
     <nav class="tabs" aria-label="Navigation">
       <a href="#accueil">Accueil</a><a href="#ressources">Ressources</a><a href="#depenses">Dépenses</a><a href="#telephone">Sur téléphone</a><a href="#confiance">Confiance</a><a class="btn" href="#telecharger">Télécharger</a>
     </nav>
@@ -687,11 +680,12 @@ body{position:relative;isolation:isolate}
 <main id="main">
 
 <!-- ═════════ ACCUEIL ═════════ -->
-<div class="view" id="v-accueil" data-title="Aponos — le secrétaire personnel de votre foyer">
+<div class="view" id="v-accueil" data-title="Un pli d’avance — le secrétaire personnel de votre foyer">
   <section class="hero2">
     <div class="h2-copy">
       <span class="pill rise"><i></i>Version de test · accès sur invitation</span>
-      <h1 class="rise" style="--d:.08s"><span class="ln">Le secrétaire personnel</span><span class="ln">de votre <em>foyer<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop id="sw0" offset="0" stop-color="#df9f33"/><stop id="sw1" offset="1" stop-color="#f4d283"/></linearGradient></defs><path class="sw" fill="url(#swg)" d="M2 12.6 C 50 4.2, 130 1, 198 5.4 C 135 7.6, 66 10.6, 2 12.6 Z"/></svg></em>.</span></h1>
+      <h1 class="rise" style="--d:.08s"><span class="ln">Vos papiers ?</span><span class="ln">C’est <em>plié.<svg viewBox="0 0 200 16" preserveAspectRatio="none" aria-hidden="true" focusable="false"><defs><linearGradient id="swg" x1="0" y1="0" x2="1" y2="0"><stop id="sw0" offset="0" stop-color="#df9f33"/><stop id="sw1" offset="1" stop-color="#f4d283"/></linearGradient></defs><path class="sw" fill="url(#swg)" d="M2 12.6 C 50 4.2, 130 1, 198 5.4 C 135 7.6, 66 10.6, 2 12.6 Z"/></svg></em></span></h1>
+      <p class="sig rise" style="--d:.12s">Le secrétaire personnel de votre foyer</p>
       <p class="lead rise" style="--d:.16s">Contrats, salaires, aides, dépenses, courriers, CV : toute la paperasse d’une maison, rangée au même endroit, chez vous. Et un moment pour souffler quand il le faut.</p>
       <div class="cta rise" style="--d:.24s">
         <a class="btn" href="#telecharger">Télécharger pour Windows</a>
@@ -701,7 +695,7 @@ body{position:relative;isolation:isolate}
       <p class="licnote rise" style="--d:.34s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 4.5 6.2v5.4c0 4.4 3.1 8 7.5 9.2 4.4-1.2 7.5-4.8 7.5-9.2V6.2z"/><path d="m8.8 12.2 2.3 2.3 4.2-4.6"/></svg><span><b>Une licence est nécessaire.</b> Vous la demandez après l’installation, depuis l’application : elle prépare le message pour vous.</span></p>
     </div>
     <div class="hstage rise" style="--d:.36s">
-      <figure class="win2"><div class="bar2" aria-hidden="true"><i></i><i></i><i></i><span>Aponos</span></div><img src="img/hero_app.jpg?v=17" width="2400" height="1500" decoding="async" fetchpriority="high" alt="Écran d’accueil d’Aponos : « Bonsoir, que voulez-vous faire ? », le geste le plus pressant du foyer, quatre actions et quatre chiffres"></figure>
+      <figure class="win2"><div class="bar2" aria-hidden="true"><i></i><i></i><i></i><span>Un pli d’avance</span></div><img src="img/hero_app.jpg?v=18" width="2400" height="1500" decoding="async" fetchpriority="high" alt="Écran d’accueil de l’appli : « Bonsoir, que voulez-vous faire ? », le geste le plus pressant du foyer, quatre actions et quatre chiffres"></figure>
       <figure class="ph2"><img src="img/hero_phone.jpg?v=4" width="720" height="1560" decoding="async" alt="Page Salaires de l’application Android : net total, net moyen et bulletins du mois, en lecture seule"></figure>
     </div>
     <p class="hstage-cap rise" style="--d:.44s">Windows pour tout gérer, Android pour consulter. Captures avec des données fictives.</p>
@@ -709,11 +703,11 @@ body{position:relative;isolation:isolate}
 
   <section class="blk">
     <div class="wrap">
-      <div class="head"><span class="eyebrow">Trois gestes</span><h2>On respire, on repère, on règle.</h2><p>À chaque ouverture, Aponos met en avant ce qui compte aujourd’hui : une échéance proche, un paiement en retard, le geste du moment.</p></div>
+      <div class="head"><span class="eyebrow">Trois gestes</span><h2>On respire, on repère, on règle.</h2><p>À chaque ouverture, l’appli met en avant ce qui compte aujourd’hui : une échéance proche, un paiement en retard, le geste du moment.</p></div>
       <div class="gestes">
         <div class="geste"><span class="n">01</span><h3>Rangez</h3><p>Contrat, bulletin ou facture : chaque papier trouve sa place dans une seule liste, rattaché à la bonne personne et à la bonne dépense.</p></div>
         <div class="geste"><span class="n">02</span><h3>Suivez</h3><p>Ce qui arrive, ce qui est réglé, ce qu’il reste à vivre après les charges du mois : sans tableur, sans calcul.</p></div>
-        <div class="geste"><span class="n">03</span><h3>Préparez</h3><p>Un courrier, une réclamation, un CV : Aponos prépare le texte, vous relisez et vous décidez.</p></div>
+        <div class="geste"><span class="n">03</span><h3>Préparez</h3><p>Un courrier, une réclamation, un CV : l’appli prépare le texte, vous relisez et vous décidez.</p></div>
       </div>
     </div>
   </section>
@@ -735,9 +729,9 @@ body{position:relative;isolation:isolate}
     <div class="wrap">
       <div class="head"><span class="eyebrow">Deux espaces, un foyer</span><h2>Ce qui entre, ce qui sort.</h2></div>
       <div class="duo">
-        <a class="space res" href="#ressources"><div class="pic"><img src="img/res_tableau.jpg?v=17" width="2400" height="1500" alt="Tableau de bord de l’espace Ressources" loading="lazy"></div>
+        <a class="space res" href="#ressources"><div class="pic"><img src="img/res_tableau.jpg?v=18" width="2400" height="1500" alt="Tableau de bord de l’espace Ressources" loading="lazy"></div>
           <div class="tx"><h3>Ressources</h3><p>Contrats de travail, salaires, aides et droits, analyse et CV : tout ce qui rentre dans le foyer.</p><span class="go">Parcourir l’espace →</span></div></a>
-        <a class="space dep" href="#depenses"><div class="pic"><img src="img/dep_reste.jpg?v=17" width="2400" height="1500" alt="Page « Reste à vivre » de l’espace Dépenses" loading="lazy"></div>
+        <a class="space dep" href="#depenses"><div class="pic"><img src="img/dep_reste.jpg?v=18" width="2400" height="1500" alt="Page « Reste à vivre » de l’espace Dépenses" loading="lazy"></div>
           <div class="tx"><h3>Dépenses</h3><p>Frais obligatoires, crédits et dettes, reste à vivre, dossiers de réclamation et projets : tout ce qui sort.</p><span class="go">Parcourir l’espace →</span></div></a>
       </div>
     </div>
@@ -745,12 +739,12 @@ body{position:relative;isolation:isolate}
 
   <section class="blk" style="padding-top:8px">
     <div class="wrap">
-      <div class="head"><span class="eyebrow">Pour écrire et pour vérifier</span><h2>Aponos prépare. Vous relisez, vous décidez.</h2><p>Quatre aides qui préparent un texte ou une piste : l’envoi et la décision restent toujours à vous.</p></div>
+      <div class="head"><span class="eyebrow">Pour écrire et pour vérifier</span><h2>L’appli prépare. Vous relisez, vous décidez.</h2><p>Quatre aides qui préparent un texte ou une piste : l’envoi et la décision restent toujours à vous.</p></div>
       <div class="prep">
-        <div class="pcard"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></svg></span><h3>Des courriers rédigés avec vous</h3><p>Aponos résume votre cas, liste les pièces à réunir et rédige un courrier de base. Le message s’ouvre dans Outlook, pièces jointes comprises. Rien n’est envoyé sans vous.</p><p class="lim"><b>À savoir :</b> pour joindre les documents, il faut Outlook classique.</p></div>
-        <div class="pcard"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/><path d="m8.6 11.2 1.8 1.8 3.2-3.6"/></svg></span><h3>Des droits à vérifier</h3><p>D’après votre situation, Aponos repère des aides auxquelles vous pourriez avoir droit, avec le lien vers la source officielle. Une fiche relue porte sa date ; les autres le disent.</p><p class="lim"><b>À savoir :</b> c’est une piste, pas une décision d’éligibilité.</p></div>
-        <div class="pcard"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.6"/><path d="m6 6 3.5 3.5M18 6l-3.5 3.5M6 18l3.5-3.5M18 18l-3.5-3.5"/></svg></span><h3>« J’ai un problème »</h3><p>Un litige, une arnaque, un dépôt de garantie : vous racontez la situation avec vos mots, et Aponos en tire un plan par niveaux, de l’amiable jusqu’à la justice. Chaque réclamation garde ses échanges, ses délais et ses pièces.</p><p class="lim"><b>À savoir :</b> le fondement juridique cité est affiché « à vérifier ». Ni l’IA ni l’issue ne sont garanties.</p></div>
-        <div class="pcard"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 2.9 7.4 7 9 4.1-1.6 7-4.7 7-9V6z"/><path d="M9 12.2l2.2 2.2 3.8-4"/></svg></span><h3>Votre IA, sans vos noms</h3><p>Pour peaufiner un texte, vous le copiez vous-même dans l’IA de votre choix. Avant la copie, noms, IBAN, téléphones et courriels reconnus sont remplacés par des balises.</p><p class="lim"><b>À savoir :</b> Aponos ne transmet rien à une IA. <a href="#confiance">Voir comment</a></p></div>
+        <div class="pcard"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/></svg></span><h3>Des courriers rédigés avec vous</h3><p>L’appli résume votre cas, liste les pièces à réunir et rédige un courrier de base. Le message s’ouvre dans Outlook, pièces jointes comprises. Rien n’est envoyé sans vous.</p><p class="lim"><b>À savoir :</b> pour joindre les documents, il faut Outlook classique.</p></div>
+        <div class="pcard"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/><path d="m8.6 11.2 1.8 1.8 3.2-3.6"/></svg></span><h3>Des droits à vérifier</h3><p>D’après votre situation, l’appli repère des aides auxquelles vous pourriez avoir droit, avec le lien vers la source officielle. Une fiche relue porte sa date ; les autres le disent.</p><p class="lim"><b>À savoir :</b> c’est une piste, pas une décision d’éligibilité.</p></div>
+        <div class="pcard"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.6"/><path d="m6 6 3.5 3.5M18 6l-3.5 3.5M6 18l3.5-3.5M18 18l-3.5-3.5"/></svg></span><h3>« J’ai un problème »</h3><p>Un litige, une arnaque, un dépôt de garantie : vous racontez la situation avec vos mots, et l’appli en tire un plan par niveaux, de l’amiable jusqu’à la justice. Chaque réclamation garde ses échanges, ses délais et ses pièces.</p><p class="lim"><b>À savoir :</b> le fondement juridique cité est affiché « à vérifier ». Ni l’IA ni l’issue ne sont garanties.</p></div>
+        <div class="pcard"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5.5c0 4.3 2.9 7.4 7 9 4.1-1.6 7-4.7 7-9V6z"/><path d="M9 12.2l2.2 2.2 3.8-4"/></svg></span><h3>Votre IA, sans vos noms</h3><p>Pour peaufiner un texte, vous le copiez vous-même dans l’IA de votre choix. Avant la copie, noms, IBAN, téléphones et courriels reconnus sont remplacés par des balises.</p><p class="lim"><b>À savoir :</b> l’appli ne transmet rien à une IA. <a href="#confiance">Voir comment</a></p></div>
       </div>
       <div class="also"><span>Et aussi</span><em>Appel de ressources, mois par mois</em><em>Rappels de déclaration (CAF, France Travail)</em><em>Simulation d’emprunt indicative</em><em>Une pause pour souffler : respiration, sudoku, puzzles, sons doux, poème du jour</em></div>
     </div>
@@ -761,50 +755,50 @@ body{position:relative;isolation:isolate}
       <div class="mini">
         <a href="#telephone"><i class="mi"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M11 18.5h2"/></svg></i><b>Sur téléphone</b><span>Votre foyer en poche, en lecture, avec une copie chiffrée.</span></a>
         <a href="#confiance"><i class="mi"><svg viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2.6"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/><path d="M12 14.6v2.2"/></svg></i><b>Vos papiers restent chez vous</b><span>Ni compte en ligne, ni abonnement.</span></a>
-        <a href="#ressources"><i class="mi"><svg viewBox="0 0 24 24"><path d="M6.5 3h8l4 4v13.5a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14.5 3v4h4"/><path d="M9 12h6M9 15.5h6"/></svg></i><b>Un CV en quelques minutes</b><span>Vous décrivez vos expériences, Aponos en déduit des compétences à confirmer. Export en PDF, Word ou texte.</span></a>
+        <a href="#ressources"><i class="mi"><svg viewBox="0 0 24 24"><path d="M6.5 3h8l4 4v13.5a1 1 0 0 1-1 1h-11a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14.5 3v4h4"/><path d="M9 12h6M9 15.5h6"/></svg></i><b>Un CV en quelques minutes</b><span>Vous décrivez vos expériences, l’appli en déduit des compétences à confirmer. Export en PDF, Word ou texte.</span></a>
       </div>
     </div>
   </section>
 
   <section class="blk" style="padding-top:8px">
-    <div class="wrap"><div class="band"><img class="band-em" src="img/aponos-emblem.png?v=9" alt="" aria-hidden="true"><div><h2>Envie de l’essayer chez vous ?</h2><p>Installation en quelques minutes. La licence, liée à votre ordinateur, se demande ensuite depuis l’application.</p></div><a class="btn" href="#telecharger">Télécharger Aponos</a></div></div>
+    <div class="wrap"><div class="band"><img class="band-em" src="img/aponos-emblem.png?v=10" alt="" aria-hidden="true"><div><h2>Envie de l’essayer chez vous ?</h2><p>Installation en quelques minutes. La licence, liée à votre ordinateur, se demande ensuite depuis l’application.</p></div><a class="btn" href="#telecharger">Télécharger l’appli</a></div></div>
   </section>
 </div>
 
 <!-- ═════════ RESSOURCES ═════════ -->
-<div class="view" id="v-ressources" data-title="Ressources — Aponos">
+<div class="view" id="v-ressources" data-title="Ressources — Un pli d’avance">
   <section class="blk ouv vert">
     <div class="wrap">
       <div class="head"><span class="eyebrow">Espace Ressources</span><h2>Tout ce qui rentre dans le foyer, enfin au même endroit.</h2><p>Choisissez une page dans la liste pour la voir en vrai. Les captures utilisent des données fictives.</p></div>
       <div class="show res" data-show>
         <div class="list" role="tablist" aria-label="Pages de l’espace Ressources">
-          <button role="tab" aria-selected="true" data-src="img/res_accueil.jpg?v=17" data-alt="Accueil : le geste le plus pressant, quatre actions et quatre chiffres, teinte verte" data-cap="Un seul accueil pour le foyer : le geste le plus pressant, puis le suivant, quatre actions courantes, et quatre chiffres — ce qui est rentré, ce qui reste à régler, le reste à vivre, les aides à vérifier."><b>Accueil</b><span>Le geste du moment, quatre chiffres</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_tableau.jpg?v=17" data-alt="Tableau de bord : ressources du mois, démarches à faire, répartition mensuelle" data-cap="Où en est mon foyer ? Les ressources de l’année, ce qu’il faut faire maintenant et ce qui arrive, en un coup d’œil."><b>Tableau de bord</b><span>L’état du foyer en un coup d’œil</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_contrats.jpg?v=17" data-alt="Contrats de travail : liste des contrats avec leur document" data-cap="Chaque contrat est rangé avec son document. Aponos signale ceux dont le contrat signé n’est pas encore classé."><b>Contrats de travail</b><span>Chaque contrat, avec son document</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_salaires.jpg?v=17" data-alt="Salaires : bulletins par mois avec total, net moyen et heures" data-cap="Chaque rémunération est reliée à son contrat et à son bulletin. Le total, le net moyen et les heures du mois se lisent à droite."><b>Salaires</b><span>Bulletins, net, heures</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_aides.jpg?v=17" data-alt="Aides et droits : aides enregistrées par organisme" data-cap="Les aides reçues, organisme par organisme, avec leur fréquence. « Vérifier les droits » propose des pistes à examiner."><b>Aides et droits</b><span>Ce qui est versé, ce qui est à vérifier</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_analyse.jpg?v=17" data-alt="Analyse : évolution mensuelle des ressources par membre du foyer" data-cap="D’où vient l’argent du foyer, et qui y contribue ? Évolution mois par mois, répartition entre salaires, aides et autres ressources."><b>Analyse</b><span>D’où vient l’argent du foyer</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_documents.jpg?v=17" data-alt="Documents : liste commune aux deux espaces, classée par type, personne et rattachement" data-cap="Bulletins, contrats, factures, pièces de dossier : une seule liste pour les deux espaces, avec ce à quoi chaque papier se rattache. Cochez, et Aponos prépare l’envoi."><b>Documents</b><span>Tous les papiers, une seule liste</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_traiter.jpg?v=17" data-alt="À traiter : démarches classées de la plus pressée à la plus tranquille" data-cap="Une chose à la fois : les démarches sont classées de la plus pressée à la plus tranquille, avec un bouton pour les démarrer."><b>À traiter</b><span>Une démarche à la fois</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_courriers.jpg?v=17" data-alt="Courriers : historique daté avec destinataire et état" data-cap="L’historique des courriers préparés avec Aponos : date, destinataire, état. Le message s’ouvre dans Outlook ; c’est vous qui l’envoyez."><b>Courriers</b><span>Préparés, puis envoyés par vous</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_contacts.jpg?v=17" data-alt="Contacts : fiches classées de A à Z" data-cap="Employeurs, organismes, proches : les mêmes fiches dans les deux espaces. Celles à compléter se repèrent d’un coup d’œil."><b>Contacts</b><span>Les fiches utiles</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_foyer.jpg?v=17" data-alt="Foyer : logement, loyer, charges, membres et parcours" data-cap="Le logement (loyer, charges, total), les personnes qui composent le foyer et leur parcours, réunis au même endroit."><b>Foyer</b><span>Logement et membres</span></button>
-          <button role="tab" aria-selected="false" data-src="img/res_pause.jpg?v=17" data-alt="Faire une pause : respiration guidée, sudoku, puzzle, sons doux et poème du jour" data-cap="Un moment pour souffler, sans quitter Aponos : un cercle qui guide la respiration, un sudoku, des puzzles, des sons doux et un poème du jour. Tout fonctionne sans Internet ; si vous le demandez, 76 tableaux du domaine public complètent les puzzles, trois par trois."><b>Faire une pause</b><span>Respirer, jouer, écouter</span></button>
+          <button role="tab" aria-selected="true" data-src="img/res_accueil.jpg?v=18" data-alt="Accueil : le geste le plus pressant, quatre actions et quatre chiffres, teinte verte" data-cap="Un seul accueil pour le foyer : le geste le plus pressant, puis le suivant, quatre actions courantes, et quatre chiffres — ce qui est rentré, ce qui reste à régler, le reste à vivre, les aides à vérifier."><b>Accueil</b><span>Le geste du moment, quatre chiffres</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_tableau.jpg?v=18" data-alt="Tableau de bord : ressources du mois, démarches à faire, répartition mensuelle" data-cap="Où en est mon foyer ? Les ressources de l’année, ce qu’il faut faire maintenant et ce qui arrive, en un coup d’œil."><b>Tableau de bord</b><span>L’état du foyer en un coup d’œil</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_contrats.jpg?v=18" data-alt="Contrats de travail : liste des contrats avec leur document" data-cap="Chaque contrat est rangé avec son document. L’appli signale ceux dont le contrat signé n’est pas encore classé."><b>Contrats de travail</b><span>Chaque contrat, avec son document</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_salaires.jpg?v=18" data-alt="Salaires : bulletins par mois avec total, net moyen et heures" data-cap="Chaque rémunération est reliée à son contrat et à son bulletin. Le total, le net moyen et les heures du mois se lisent à droite."><b>Salaires</b><span>Bulletins, net, heures</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_aides.jpg?v=18" data-alt="Aides et droits : aides enregistrées par organisme" data-cap="Les aides reçues, organisme par organisme, avec leur fréquence. « Vérifier les droits » propose des pistes à examiner."><b>Aides et droits</b><span>Ce qui est versé, ce qui est à vérifier</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_analyse.jpg?v=18" data-alt="Analyse : évolution mensuelle des ressources par membre du foyer" data-cap="D’où vient l’argent du foyer, et qui y contribue ? Évolution mois par mois, répartition entre salaires, aides et autres ressources."><b>Analyse</b><span>D’où vient l’argent du foyer</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_documents.jpg?v=18" data-alt="Documents : liste commune aux deux espaces, classée par type, personne et rattachement" data-cap="Bulletins, contrats, factures, pièces de dossier : une seule liste pour les deux espaces, avec ce à quoi chaque papier se rattache. Cochez, et l’appli prépare l’envoi."><b>Documents</b><span>Tous les papiers, une seule liste</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_traiter.jpg?v=18" data-alt="À traiter : démarches classées de la plus pressée à la plus tranquille" data-cap="Une chose à la fois : les démarches sont classées de la plus pressée à la plus tranquille, avec un bouton pour les démarrer."><b>À traiter</b><span>Une démarche à la fois</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_courriers.jpg?v=18" data-alt="Courriers : historique daté avec destinataire et état" data-cap="L’historique des courriers préparés avec l’appli : date, destinataire, état. Le message s’ouvre dans Outlook ; c’est vous qui l’envoyez."><b>Courriers</b><span>Préparés, puis envoyés par vous</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_contacts.jpg?v=18" data-alt="Contacts : fiches classées de A à Z" data-cap="Employeurs, organismes, proches : les mêmes fiches dans les deux espaces. Celles à compléter se repèrent d’un coup d’œil."><b>Contacts</b><span>Les fiches utiles</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_foyer.jpg?v=18" data-alt="Foyer : logement, loyer, charges, membres et parcours" data-cap="Le logement (loyer, charges, total), les personnes qui composent le foyer et leur parcours, réunis au même endroit."><b>Foyer</b><span>Logement et membres</span></button>
+          <button role="tab" aria-selected="false" data-src="img/res_pause.jpg?v=18" data-alt="Faire une pause : respiration guidée, sudoku, puzzle, sons doux et poème du jour" data-cap="Un moment pour souffler, sans quitter l’appli : un cercle qui guide la respiration, un sudoku, des puzzles, des sons doux et un poème du jour. Tout fonctionne sans Internet ; si vous le demandez, 76 tableaux du domaine public complètent les puzzles, trois par trois."><b>Faire une pause</b><span>Respirer, jouer, écouter</span></button>
         </div>
-        <figure class="stage" style="margin:0"><div class="wbox"><div class="win"><div class="chrome"><i></i><i></i><i></i></div><img data-stage src="img/res_accueil.jpg?v=17" width="2400" height="1500" alt="Accueil : le geste le plus pressant, quatre actions et quatre chiffres, teinte verte"></div></div><figcaption data-cap-out>Un seul accueil pour le foyer : le geste le plus pressant, puis le suivant, quatre actions courantes, et quatre chiffres — ce qui est rentré, ce qui reste à régler, le reste à vivre, les aides à vérifier.</figcaption></figure>
+        <figure class="stage" style="margin:0"><div class="wbox"><div class="win"><div class="chrome"><i></i><i></i><i></i></div><img data-stage src="img/res_accueil.jpg?v=18" width="2400" height="1500" alt="Accueil : le geste le plus pressant, quatre actions et quatre chiffres, teinte verte"></div></div><figcaption data-cap-out>Un seul accueil pour le foyer : le geste le plus pressant, puis le suivant, quatre actions courantes, et quatre chiffres — ce qui est rentré, ce qui reste à régler, le reste à vivre, les aides à vérifier.</figcaption></figure>
       </div>
     </div>
   </section>
   <section class="blk" style="padding-top:0">
     <div class="wrap" style="display:grid;gap:26px">
-      <div class="head" style="margin:0"><span class="eyebrow">Générateur de CV</span><h2>Vous racontez votre travail. Aponos en tire vos compétences.</h2>
+      <div class="head" style="margin:0"><span class="eyebrow">Générateur de CV</span><h2>Vous racontez votre travail. L’appli en tire vos compétences.</h2>
         <p>L’assistant part de votre fiche, de vos contrats ou d’un ancien CV. Vous relisez chaque ligne, l’aperçu se met à jour en direct.</p></div>
       <div class="cvduo">
-        <figure class="paper" style="margin:0"><img src="img/res_cv.jpg?v=17" width="2400" height="1501" loading="lazy" alt="Assistant de CV : la description d’une expérience, les compétences qui en sont déduites et l’aperçu du CV"></figure>
+        <figure class="paper" style="margin:0"><img src="img/res_cv.jpg?v=18" width="2400" height="1501" loading="lazy" alt="Assistant de CV : la description d’une expérience, les compétences qui en sont déduites et l’aperçu du CV"></figure>
         <ul class="cvpts">
-          <li><b>Les compétences que vous oubliez</b><span>Vous écrivez « factures » et « planning » : Aponos propose Facturation et Gestion de plannings. D’autres viennent du répertoire des métiers de France Travail (ROME). Rien n’entre sans votre clic.</span></li>
+          <li><b>Les compétences que vous oubliez</b><span>Vous écrivez « factures » et « planning » : l’appli propose Facturation et Gestion de plannings. D’autres viennent du répertoire des métiers de France Travail (ROME). Rien n’entre sans votre clic.</span></li>
           <li><b>Une page bien remplie</b><span>Le texte s’ajuste à la feuille, et une deuxième page n’apparaît pas pour deux lignes. Cinq styles, huit couleurs, A4 ou Letter.</span></li>
-          <li><b>Votre IA, si vous le voulez</b><span>Aponos prépare la demande, noms masqués. Vous choisissez ensuite ligne par ligne, et tout chiffre absent de votre CV est signalé.</span></li>
+          <li><b>Votre IA, si vous le voulez</b><span>L’appli prépare la demande, noms masqués. Vous choisissez ensuite ligne par ligne, et tout chiffre absent de votre CV est signalé.</span></li>
           <li><b>Un contrôle avant l’export</b><span>Dates, rubriques vides, longueur : ce qui manque est dit. Export en PDF, Word ou texte brut.</span></li>
         </ul>
       </div>
@@ -815,29 +809,29 @@ body{position:relative;isolation:isolate}
 </div>
 
 <!-- ═════════ DÉPENSES ═════════ -->
-<div class="view" id="v-depenses" data-title="Dépenses — Aponos">
+<div class="view" id="v-depenses" data-title="Dépenses — Un pli d’avance">
   <section class="blk ouv bleu">
     <div class="wrap">
       <div class="head"><span class="eyebrow">Espace Dépenses</span><h2>Ce qui sort, ce qui arrive, ce qu’il reste.</h2><p>Choisissez une page dans la liste pour la voir en vrai. Les captures utilisent des données fictives.</p></div>
       <div class="show dep" data-show>
         <div class="list" role="tablist" aria-label="Pages de l’espace Dépenses">
-          <button role="tab" aria-selected="true" data-src="img/dep_accueil.jpg?v=17" data-alt="Accueil : le geste le plus pressant, quatre actions et quatre chiffres, teinte bleue" data-cap="Un seul accueil pour le foyer : le geste le plus pressant, puis le suivant, quatre actions courantes, et quatre chiffres — ce qui est rentré, ce qui reste à régler, le reste à vivre, les aides à vérifier."><b>Accueil</b><span>Le même, aux couleurs de l’espace</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_tableau.jpg?v=17" data-alt="Tableau de bord des Dépenses : retards, échéances et répartition des dépenses" data-cap="Les paiements en retard, les échéances à venir, les dépenses du mois et leur évolution : tout se met à jour au fil de vos saisies."><b>Tableau de bord</b><span>Le mois en un coup d’œil</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_frais.jpg?v=17" data-alt="Frais obligatoires : total, répartition par catégorie et liste des dépenses" data-cap="Loyer, assurances, énergie, télécom : le total des frais obligatoires, leur répartition par catégorie et la liste, avec ce qui est déjà réglé."><b>Frais obligatoires</b><span>Loyer, assurances, énergie…</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_credits.jpg?v=17" data-alt="Crédits et dettes : reste dû, mensualités et liste des crédits" data-cap="Le reste dû, les mensualités et le taux d’endettement se calculent à partir des crédits saisis ; la liste détaille chaque crédit."><b>Crédits et dettes</b><span>Reste dû et mensualités</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_reste.jpg?v=17" data-alt="Reste à vivre : ce qu’il reste après les charges du mois" data-cap="Que reste-t-il après les charges du mois ? Le reste à vivre, par jour et sur le mois, avec les échéances à venir et une simulation « Et si je dépense… ? »."><b>Reste à vivre</b><span>Ce qu’il reste après les charges</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_dossiers.jpg?v=17" data-alt="Dossiers : à faire maintenant, en attente d’une réponse, terminés" data-cap="Un litige, une facture contestée : ce qu’il faut faire maintenant, ce qui attend une réponse, les prochains délais — et pour chaque dossier, le courrier de réclamation que vous relisez avant l’envoi."><b>Dossiers</b><span>Réclamations, étape par étape</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_projets.jpg?v=17" data-alt="Projets : budget, étapes et dates" data-cap="Un projet, une étape après l’autre : budget, étapes à franchir, dépenses réalisées et échéances à surveiller."><b>Projets</b><span>Un objectif, des étapes</span></button>
-          <button role="tab" aria-selected="false" data-src="img/dep_documents.jpg?v=17" data-alt="Documents vus des Dépenses : étiquettes par frais, réclamation ou ressource" data-cap="La même liste que côté Ressources. Chaque pièce porte l’étiquette de ce qui la concerne : frais, crédit, réclamation, projet. Les pièces manquantes sont signalées."><b>Documents</b><span>La même liste, vue des dépenses</span></button>
+          <button role="tab" aria-selected="true" data-src="img/dep_accueil.jpg?v=18" data-alt="Accueil : le geste le plus pressant, quatre actions et quatre chiffres, teinte bleue" data-cap="Un seul accueil pour le foyer : le geste le plus pressant, puis le suivant, quatre actions courantes, et quatre chiffres — ce qui est rentré, ce qui reste à régler, le reste à vivre, les aides à vérifier."><b>Accueil</b><span>Le même, aux couleurs de l’espace</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_tableau.jpg?v=18" data-alt="Tableau de bord des Dépenses : retards, échéances et répartition des dépenses" data-cap="Les paiements en retard, les échéances à venir, les dépenses du mois et leur évolution : tout se met à jour au fil de vos saisies."><b>Tableau de bord</b><span>Le mois en un coup d’œil</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_frais.jpg?v=18" data-alt="Frais obligatoires : total, répartition par catégorie et liste des dépenses" data-cap="Loyer, assurances, énergie, télécom : le total des frais obligatoires, leur répartition par catégorie et la liste, avec ce qui est déjà réglé."><b>Frais obligatoires</b><span>Loyer, assurances, énergie…</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_credits.jpg?v=18" data-alt="Crédits et dettes : reste dû, mensualités et liste des crédits" data-cap="Le reste dû, les mensualités et le taux d’endettement se calculent à partir des crédits saisis ; la liste détaille chaque crédit."><b>Crédits et dettes</b><span>Reste dû et mensualités</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_reste.jpg?v=18" data-alt="Reste à vivre : ce qu’il reste après les charges du mois" data-cap="Que reste-t-il après les charges du mois ? Le reste à vivre, par jour et sur le mois, avec les échéances à venir et une simulation « Et si je dépense… ? »."><b>Reste à vivre</b><span>Ce qu’il reste après les charges</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_dossiers.jpg?v=18" data-alt="Dossiers : à faire maintenant, en attente d’une réponse, terminés" data-cap="Un litige, une facture contestée : ce qu’il faut faire maintenant, ce qui attend une réponse, les prochains délais — et pour chaque dossier, le courrier de réclamation que vous relisez avant l’envoi."><b>Dossiers</b><span>Réclamations, étape par étape</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_projets.jpg?v=18" data-alt="Projets : budget, étapes et dates" data-cap="Un projet, une étape après l’autre : budget, étapes à franchir, dépenses réalisées et échéances à surveiller."><b>Projets</b><span>Un objectif, des étapes</span></button>
+          <button role="tab" aria-selected="false" data-src="img/dep_documents.jpg?v=18" data-alt="Documents vus des Dépenses : étiquettes par frais, réclamation ou ressource" data-cap="La même liste que côté Ressources. Chaque pièce porte l’étiquette de ce qui la concerne : frais, crédit, réclamation, projet. Les pièces manquantes sont signalées."><b>Documents</b><span>La même liste, vue des dépenses</span></button>
         </div>
-        <figure class="stage" style="margin:0"><div class="wbox"><div class="win"><div class="chrome"><i></i><i></i><i></i></div><img data-stage src="img/dep_accueil.jpg?v=17" width="2400" height="1500" alt="Accueil : le geste le plus pressant, quatre actions et quatre chiffres, teinte bleue"></div></div><figcaption data-cap-out>Un seul accueil pour le foyer : le geste le plus pressant, puis le suivant, quatre actions courantes, et quatre chiffres — ce qui est rentré, ce qui reste à régler, le reste à vivre, les aides à vérifier.</figcaption></figure>
+        <figure class="stage" style="margin:0"><div class="wbox"><div class="win"><div class="chrome"><i></i><i></i><i></i></div><img data-stage src="img/dep_accueil.jpg?v=18" width="2400" height="1500" alt="Accueil : le geste le plus pressant, quatre actions et quatre chiffres, teinte bleue"></div></div><figcaption data-cap-out>Un seul accueil pour le foyer : le geste le plus pressant, puis le suivant, quatre actions courantes, et quatre chiffres — ce qui est rentré, ce qui reste à régler, le reste à vivre, les aides à vérifier.</figcaption></figure>
       </div>
     </div>
   </section>
 </div>
 
 <!-- ═════════ TÉLÉPHONE ═════════ -->
-<div class="view" id="v-telephone" data-title="Sur téléphone — Aponos">
+<div class="view" id="v-telephone" data-title="Sur téléphone — Un pli d’avance">
   <section class="blk ouv tel">
     <div class="wrap split">
       <div>
@@ -845,7 +839,7 @@ body{position:relative;isolation:isolate}
         <h2 style="margin:14px 0">Votre foyer en poche, en lecture.</h2>
         <p class="lead">L’application Android emporte une copie chiffrée de vos données pour les consulter, exporter, imprimer ou envoyer par mail avec les justificatifs. Elle se met à jour chez vous, sur le Wi-Fi de la maison.</p>
         <ol class="steps">
-          <li><span><strong>Installez Aponos sur l’ordinateur</strong>, puis l’application Android sur le téléphone.</span></li>
+          <li><span><strong>Installez l’appli sur l’ordinateur</strong>, puis l’application Android sur le téléphone.</span></li>
           <li><span><strong>Scannez le QR code</strong> affiché sur l’ordinateur (Paramètres › Téléphone).</span></li>
           <li><span><strong>Créez votre code à six chiffres</strong> ; l’empreinte digitale est possible.</span></li>
         </ol>
@@ -867,10 +861,10 @@ body{position:relative;isolation:isolate}
 </div>
 
 <!-- ═════════ CONFIANCE ═════════ -->
-<div class="view" id="v-confiance" data-title="Confiance — Aponos">
+<div class="view" id="v-confiance" data-title="Confiance — Un pli d’avance">
   <section class="blk phero">
     <div class="wrap">
-      <div class="head"><span class="eyebrow">Confiance</span><h2>Vos papiers restent chez vous.</h2><p>Aponos ne demande ni compte en ligne ni abonnement.</p></div>
+      <div class="head"><span class="eyebrow">Confiance</span><h2>Vos papiers restent chez vous.</h2><p>L’appli ne demande ni compte en ligne ni abonnement.</p></div>
       <div class="trust">
         <div><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 3.8 20.5 11"/><path d="M5.8 9.5V20h12.4V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><b>Enregistré sur votre ordinateur</b><p>Les données du foyer sont stockées dans une base chiffrée, dont la clé est protégée par votre session Windows.</p></div>
         <div><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M11 18.5h2"/></svg></span><b>Une copie téléphone chiffrée</b><p>La copie Android est chiffrée avec une clé transmise par le QR code, et circule uniquement sur le Wi-Fi de la maison.</p></div>
@@ -880,14 +874,14 @@ body{position:relative;isolation:isolate}
   </section>
   <section class="blk after-phero" style="padding-top:0">
     <div class="wrap">
-      <div class="head"><span class="eyebrow">Pour celles et ceux qui vérifient</span><h2>Ce que le code fait réellement.</h2><p>Chaque ligne ci-dessous a été relevée dans le code d’Aponos, en novembre puis en décembre 2026, avec sa limite. Rien n’est une promesse de plus que ce qui est écrit.</p></div>
+      <div class="head"><span class="eyebrow">Pour celles et ceux qui vérifient</span><h2>Ce que le code fait réellement.</h2><p>Chaque ligne ci-dessous a été relevée dans le code de l’appli, en novembre puis en décembre 2026, avec sa limite. Rien n’est une promesse de plus que ce qui est écrit.</p></div>
       <div class="spec">
 <details class="row" open><summary><span class="tag">Ordinateur</span><span class="st"><h3>La base du foyer</h3><span class="gist">Une base chiffrée, dont la clé est protégée par votre session Windows.</span></span><span class="limdot">avec limite</span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Le fichier de la base (extension <code>.db</code>) est chiffré avec SQLCipher. Sa clé, de 256 bits, est tirée au hasard au premier lancement et rangée dans un petit fichier de clé du même dossier, lui-même protégé par l’API Windows DPAPI. SQLCipher la reçoit sous forme de clé brute : il n’y a aucun mot de passe à deviner. Une base d’une ancienne version, encore lisible en clair, est convertie au premier lancement ; le fichier converti est relu avant de remplacer l’original.</p>
             <p class="lim"><b>Limite.</b> DPAPI rattache la clé à votre compte Windows : selon la documentation de Microsoft, seul un utilisateur disposant des mêmes identifiants de connexion peut en général déchiffrer les données. Cela n’arrête pas un programme malveillant qui s’exécute sous votre propre session.</p></div></details>
-<details class="row"><summary><span class="tag">Ordinateur</span><span class="st"><h3>La sauvegarde</h3><span class="gist">Un seul fichier, chiffré par votre mot de passe, contrôlé avant toute restauration.</span></span><span class="limdot">avec limite</span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>La base et les justificatifs sont chiffrés en AES-256-GCM, avec une clé dérivée de votre mot de passe par scrypt (n = 65 536, r = 8, p = 1). Le fichier est relu en entier avant d’être annoncé comme bon. À la restauration, il est d’abord déchiffré et contrôlé à part ; les données en place sont ensuite déplacées dans un dossier « avant-restauration », et une coupure de courant pendant l’échange est réparée au lancement suivant. Aponos propose de l’écrire directement sur une clé USB ou un autre disque, et vous la rappelle quand elle manque ou date de plus de trente jours.</p>
+<details class="row"><summary><span class="tag">Ordinateur</span><span class="st"><h3>La sauvegarde</h3><span class="gist">Un seul fichier, chiffré par votre mot de passe, contrôlé avant toute restauration.</span></span><span class="limdot">avec limite</span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>La base et les justificatifs sont chiffrés en AES-256-GCM, avec une clé dérivée de votre mot de passe par scrypt (n = 65 536, r = 8, p = 1). Le fichier est relu en entier avant d’être annoncé comme bon. À la restauration, il est d’abord déchiffré et contrôlé à part ; les données en place sont ensuite déplacées dans un dossier « avant-restauration », et une coupure de courant pendant l’échange est réparée au lancement suivant. L’appli propose de l’écrire directement sur une clé USB ou un autre disque, et vous la rappelle quand elle manque ou date de plus de trente jours.</p>
             <p class="lim"><b>Limite.</b> Un mot de passe perdu ne se retrouve pas. La licence, les réglages et la liaison avec le téléphone n’y figurent pas. L’export ZIP, lui, n’est pas chiffré.</p></div></details>
 <details class="row"><summary><span class="tag">Ordinateur</span><span class="st"><h3>Les justificatifs</h3><span class="gist">Chaque PDF ou photo est rangé dans un fichier protégé par DPAPI.</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Chaque PDF ou photo est écrit dans un fichier protégé par DPAPI (reconnaissable à son en-tête propre à l’application) ; un ancien fichier en clair est converti dès qu’il est rencontré. Les types de fichiers actifs (HTML, SVG, XML, JavaScript) ne s’affichent jamais dans l’application : ils sont proposés en téléchargement, avec une politique de sécurité qui interdit tout contenu actif.</p></div></details>
-<details class="row"><summary><span class="tag">Réseau</span><span class="st"><h3>Le serveur local</h3><span class="gist">Par défaut, seul cet ordinateur peut parler à Aponos.</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Par défaut, Aponos n’écoute que l’adresse <code>127.0.0.1</code> : seul cet ordinateur peut lui parler. Elle ne s’ouvre au Wi-Fi de la maison (<code>0.0.0.0</code>) que si vous activez « Autoriser l’accès depuis le Wi-Fi de la maison » ; le réglage s’applique sans redémarrage. La création du compte, l’association des téléphones et les réglages réseau sont refusés à toute requête qui ne vient pas de l’ordinateur lui-même. Un appareil du réseau qui échoue cinq fois est mis en attente une minute, durée doublée à chaque série d’échecs, jusqu’à dix minutes.</p></div></details>
+<details class="row"><summary><span class="tag">Réseau</span><span class="st"><h3>Le serveur local</h3><span class="gist">Par défaut, seul cet ordinateur peut parler à l’appli.</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Par défaut, l’appli n’écoute que l’adresse <code>127.0.0.1</code> : seul cet ordinateur peut lui parler. Elle ne s’ouvre au Wi-Fi de la maison (<code>0.0.0.0</code>) que si vous activez « Autoriser l’accès depuis le Wi-Fi de la maison » ; le réglage s’applique sans redémarrage. La création du compte, l’association des téléphones et les réglages réseau sont refusés à toute requête qui ne vient pas de l’ordinateur lui-même. Un appareil du réseau qui échoue cinq fois est mis en attente une minute, durée doublée à chaque série d’échecs, jusqu’à dix minutes.</p></div></details>
 <details class="row"><summary><span class="tag">Compte</span><span class="st"><h3>La session</h3><span class="gist">Mot de passe haché, cookie de session protégé, jeton CSRF à chaque écriture.</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Le mot de passe du compte local est haché avec sel (fonction <code>generate_password_hash</code> de Werkzeug) et jamais conservé en clair. Le cookie de session est <code>HttpOnly</code>, <code>SameSite=Lax</code>, valable au plus 7 jours. La clé qui signe ce cookie n’est plus écrite en clair dans un fichier : elle est dérivée (HMAC-SHA-256) de la clé de la base, elle-même protégée par DPAPI. Toute écriture exige un jeton CSRF, comparé en temps constant. Sans activité, l’application se verrouille : après quinze minutes au départ, un délai que vous réglez. Les pages HTML de l’application portent une politique de sécurité de contenu (<code>Content-Security-Policy</code>) qui n’autorise, pour les chargements, que l’application elle-même, <code>geo.api.gouv.fr</code>, et Wikisource et Wikimedia Commons, dont l’usage reste facultatif (voir « Les connexions sortantes »), et interdit l’intégration dans le cadre d’un autre site ; les scripts de l’interface restant intégrés aux pages, elle limite surtout les chargements externes. Les réponses portent <code>X-Content-Type-Options: nosniff</code>, <code>X-Frame-Options: DENY</code>, <code>Referrer-Policy: no-referrer</code>, <code>Cross-Origin-Opener-Policy: same-origin</code> ; l’API n’est jamais mise en cache. La caméra, le micro et la localisation sont refusés.</p></div></details>
 <details class="row"><summary><span class="tag">Téléphone</span><span class="st"><h3>L’association par QR code</h3><span class="gist">La clé du téléphone se lit sur l’écran : elle ne circule jamais sur le réseau.</span></span><span class="limdot">avec limite</span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Le QR code contient l’adresse de l’ordinateur, un jeton aléatoire de 144 bits, à usage unique et valable dix minutes, et une clé de 256 bits propre à ce téléphone. <b>Cette clé se lit sur l’écran : elle ne circule jamais sur le réseau.</b> En échange du jeton, le téléphone reçoit un secret d’appareil de 256 bits ; l’ordinateur n’en conserve que l’empreinte SHA-256, et la compare en temps constant. La copie des données, les justificatifs et les documents envoyés par le téléphone sont chiffrés en AES-256-GCM, avec un nonce aléatoire de 96 bits et une étiquette propre à chaque usage. Le registre des téléphones (<code>mobile.json</code>) est lui aussi protégé par DPAPI. Un téléphone administrateur et deux téléphones de membres au plus ; la copie d’un membre est filtrée à son nom et ne contient pas le module Dépenses.</p>
             <p class="lim"><b>Limite.</b> Sur le Wi-Fi, les échanges passent en HTTP simple, sans TLS. Les contenus sont chiffrés, mais l’adresse des requêtes et le secret d’appareil circulent en clair : avec ce secret, un tiers du réseau pourrait télécharger la copie chiffrée, sans pouvoir la lire faute de la clé du QR code. Activez l’accès Wi-Fi sur un réseau de confiance, et coupez-le quand vous n’en avez plus besoin.</p></div></details>
@@ -897,7 +891,7 @@ body{position:relative;isolation:isolate}
             <ul>
               <li>vous saisissez un code postal à cinq chiffres dans une fiche : la commune est cherchée sur l’API publique <code>geo.api.gouv.fr</code>, qui reçoit ce code postal (et, comme tout site, l’adresse IP de votre connexion) ;</li>
               <li>vous cliquez sur un lien vers un site officiel (service-public.fr, Légifrance…) : il s’ouvre dans votre navigateur ;</li>
-              <li>vous cliquez sur « Vérifier les mises à jour » : Aponos lit le numéro de la dernière version sur <code>raw.githubusercontent.com</code>. Si vous choisissez ensuite « Mettre à jour », il télécharge l’installateur depuis GitHub et contrôle son empreinte avant de l’installer.</li>
+              <li>vous cliquez sur « Vérifier les mises à jour » : l’appli lit le numéro de la dernière version sur <code>raw.githubusercontent.com</code>. Si vous choisissez ensuite « Mettre à jour », elle télécharge l’installateur depuis GitHub et contrôle son empreinte avant de l’installer.</li>
             </ul>
             <p>Et deux options, désactivées tant que vous ne les activez pas :</p>
             <ul>
@@ -912,12 +906,12 @@ body{position:relative;isolation:isolate}
   <section class="blk" style="padding-top:0">
     <div class="wrap">
       <div class="mask">
-        <div class="paper"><img src="img/dep_masquage.jpg?v=15" width="2122" height="1490" alt="Assistant « J’ai un problème » : les noms, l’adresse, le téléphone et la référence du texte sont surlignés puis remplacés par des balises avant la copie vers l’IA" loading="lazy"></div>
+        <div class="paper"><img src="img/dep_masquage.jpg?v=18" width="2122" height="1490" alt="Assistant « J’ai un problème » : les noms, l’adresse, le téléphone et la référence du texte sont surlignés puis remplacés par des balises avant la copie vers l’IA" loading="lazy"></div>
         <div>
           <span class="eyebrow">Avant de consulter une IA</span>
           <h3>Vos noms restent ici, même quand vous demandez de l’aide.</h3>
-          <p>Dans l’assistant « J’ai un problème », Aponos prépare la demande à copier dans l’IA de votre choix. Les noms, adresses, courriels, téléphones, IBAN, numéros de sécurité sociale et références qu’elle reconnaît sont remplacés par des balises comme «PERSONNE_1».</p>
-          <p>La table de correspondance reste sur votre ordinateur : à la réponse de l’IA, vos vraies données reviennent, ici seulement. Aucune fonction d’Aponos n’envoie vos données à une IA : le code d’envoi direct qui subsistait dans une ancienne version a été retiré, et c’est vous qui copiez la demande, après avoir relu l’aperçu.</p>
+          <p>Dans l’assistant « J’ai un problème », l’appli prépare la demande à copier dans l’IA de votre choix. Les noms, adresses, courriels, téléphones, IBAN, numéros de sécurité sociale et références qu’elle reconnaît sont remplacés par des balises comme «PERSONNE_1».</p>
+          <p>La table de correspondance reste sur votre ordinateur : à la réponse de l’IA, vos vraies données reviennent, ici seulement. Aucune fonction de l’appli n’envoie vos données à une IA : le code d’envoi direct qui subsistait dans une ancienne version a été retiré, et c’est vous qui copiez la demande, après avoir relu l’aperçu.</p>
           <p class="note" style="margin-top:6px">Captures avec des données fictives.</p>
         </div>
       </div>
@@ -925,11 +919,11 @@ body{position:relative;isolation:isolate}
   </section>
   <section class="blk" style="padding-top:0">
     <div class="wrap">
-      <div class="lims-head"><span class="eyebrow">Limites</span><h3>Ce qu’Aponos ne prétend pas faire.</h3></div>
+      <div class="lims-head"><span class="eyebrow">Limites</span><h3>Ce que l’appli ne prétend pas faire.</h3></div>
       <div class="lims">
         <div class="lm"><b>Protéger d’un programme malveillant déjà présent</b><p>Sous votre session Windows, DPAPI protège des autres comptes et du disque emporté seul, pas d’un logiciel qui tourne sous votre identité.</p></div>
         <div class="lm"><b>Chiffrer le Wi-Fi à votre place</b><p>L’accès depuis le téléphone utilise HTTP ; seuls les contenus sont chiffrés.</p></div>
-        <div class="lm"><b>Reconnaître tous les noms dans le masquage</b><p>Il s’appuie sur les noms saisis dans Aponos et sur des règles (titres de civilité, formats d’IBAN, de téléphone, de courriel…). Un nom écrit sans titre et inconnu du logiciel peut passer : l’aperçu est là pour votre relecture.</p></div>
+        <div class="lm"><b>Reconnaître tous les noms dans le masquage</b><p>Il s’appuie sur les noms saisis dans l’appli et sur des règles (titres de civilité, formats d’IBAN, de téléphone, de courriel…). Un nom écrit sans titre et inconnu du logiciel peut passer : l’aperçu est là pour votre relecture.</p></div>
         <div class="lm"><b>Remplacer un code solide sur le téléphone</b><p>Un code à six chiffres reste court.</p></div>
       </div>
     </div>
@@ -939,7 +933,7 @@ body{position:relative;isolation:isolate}
       <div class="lims-head"><span class="eyebrow">Vérifier soi-même</span><h3>Trois contrôles à la portée de tous.</h3></div>
       <ol class="checks">
         <li><span class="n" aria-hidden="true">1</span><b>La base est illisible.</b><p>Dans ce dossier, ouvrez le fichier <code>.db</code> avec un éditeur hexadécimal :</p><code>%LOCALAPPDATA%\<wbr>Aponos\<wbr>data\</code><p>Il ne commence pas par « SQLite format 3 », l’en-tête d’une base non chiffrée.</p></li>
-        <li><span class="n" aria-hidden="true">2</span><b>Le serveur ne sort pas de l’ordinateur.</b><p>Wi-Fi désactivé dans Aponos, lancez :</p><code>netstat -ano | findstr LISTENING</code><p>Le port d’Aponos est lié à <code>127.0.0.1</code>, non à <code>0.0.0.0</code>.</p></li>
+        <li><span class="n" aria-hidden="true">2</span><b>Le serveur ne sort pas de l’ordinateur.</b><p>Wi-Fi désactivé dans l’appli, lancez :</p><code>netstat -ano | findstr LISTENING</code><p>Le port de l’appli est lié à <code>127.0.0.1</code>, non à <code>0.0.0.0</code>.</p></li>
         <li><span class="n" aria-hidden="true">3</span><b>Le programme est celui publié.</b><p>Comparez l’empreinte SHA-256 du fichier d’installation à celle de la page Télécharger.</p></li>
       </ol>
     </div>
@@ -953,16 +947,16 @@ body{position:relative;isolation:isolate}
         <li>NIST, <a href="https://csrc.nist.gov/pubs/sp/800/38/d/final" target="_blank" rel="noopener">SP 800-38D, Galois/Counter Mode (GCM) et GMAC</a>, novembre 2007.</li>
         <li>Android Developers, <a href="https://developer.android.com/privacy-and-security/keystore" target="_blank" rel="noopener">Android Keystore system</a> : clés non exportables, protection matérielle selon l’appareil.</li>
       </ul>
-      <p class="note" style="margin-top:26px;max-width:46em">Aponos est en phase de test, sur invitation. Si quelque chose vous surprend, ou si vous repérez une erreur dans cette page, écrivez-moi : c’est précisément le but de cette phase.</p>
+      <p class="note" style="margin-top:26px;max-width:46em">L’appli est en phase de test, sur invitation. Si quelque chose vous surprend, ou si vous repérez une erreur dans cette page, écrivez-moi : c’est précisément le but de cette phase.</p>
     </div>
   </section>
 </div>
 
 <!-- ═════════ TÉLÉCHARGER ═════════ -->
-<div class="view" id="v-telecharger" data-title="Télécharger — Aponos">
+<div class="view" id="v-telecharger" data-title="Télécharger — Un pli d’avance">
   <section class="blk ouv inst">
     <div class="wrap">
-      <div class="head"><span class="eyebrow">Téléchargement</span><h2>Installer Aponos.</h2><p>Gratuit, sous licence d’utilisation. La licence est liée à votre ordinateur ; elle vous est envoyée sur demande.</p></div>
+      <div class="head"><span class="eyebrow">Téléchargement</span><h2>Installer l’appli.</h2><p>Gratuit, sous licence d’utilisation. La licence est liée à votre ordinateur ; elle vous est envoyée sur demande.</p></div>
       <div class="lic3" role="note" aria-label="Déroulé : installation, demande de licence, activation">
         <div><em>1</em><b>Installer</b><span>Téléchargez puis lancez le fichier d’installation.</span></div>
         <div class="on"><em>2</em><b>Demander votre licence</b><span>Au premier lancement, l’application affiche le code de votre ordinateur et prépare le message de demande. Vous n’avez qu’à l’envoyer.</span></div>
@@ -972,16 +966,16 @@ body{position:relative;isolation:isolate}
         <div class="card">
           <span class="eyebrow">Étape 1 · sur votre ordinateur</span>
           <h3><i class="hi"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="2.2"/><path d="M8.5 20h7M12 16.5V20"/></svg></i>Windows</h3>
-          <a class="btn" href="https://github.com/mailtomehome-stack/aponos/releases/latest/download/Aponos-Setup.exe" rel="noopener">Télécharger pour Windows</a>
+          <a class="btn" href="https://github.com/mailtomehome-stack/aponos/releases/latest/download/Un-pli-d-avance-Setup.exe" rel="noopener">Télécharger pour Windows</a>
           <p class="ver">Version 286.0 · 52 Mo</p>
           <p class="ver">Espace disque requis à l’installation : 162,9 Mo</p>
           <ol class="steps">
             <li><span><strong>Téléchargez</strong> puis ouvrez le fichier d’installation.</span></li>
             <li><span><strong>Si Windows affiche un avertissement</strong> (« Windows a protégé votre ordinateur »), choisissez <em>Informations complémentaires</em>, puis <em>Exécuter quand même</em>. Le programme est récent et encore peu téléchargé ; l’intitulé exact peut varier selon la version de Windows.</span></li>
-            <li><span><strong>Au premier lancement</strong>, Aponos affiche le code de votre ordinateur et prépare le message pour demander votre licence.</span></li>
+            <li><span><strong>Au premier lancement</strong>, l’appli affiche le code de votre ordinateur et prépare le message pour demander votre licence.</span></li>
             <li><span><strong>Collez la licence reçue</strong> ou choisissez son fichier : l’application s’ouvre.</span></li>
           </ol>
-          <div class="altbox"><span class="alt-ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.3 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.3-3.6-8.5S9.6 5.9 12 3.5z"/></svg></span><div><b>Deux façons d’ouvrir Aponos</b><p>Par défaut, dans sa propre fenêtre. Le raccourci <em>Aponos — navigateur</em> (menu Démarrer, et Bureau si vous le cochez à l’installation) l’ouvre dans votre navigateur habituel. C’est aussi ce qui se passe seul si votre Windows n’a pas le composant WebView2. Dans les deux cas, vos données restent sur l’ordinateur.</p></div></div>
+          <div class="altbox"><span class="alt-ic" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.3 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.3-3.6-8.5S9.6 5.9 12 3.5z"/></svg></span><div><b>Deux façons d’ouvrir l’appli</b><p>Par défaut, dans sa propre fenêtre. Le raccourci <em>Un pli d’avance — navigateur</em> (menu Démarrer, et Bureau si vous le cochez à l’installation) l’ouvre dans votre navigateur habituel. C’est aussi ce qui se passe seul si votre Windows n’a pas le composant WebView2. Dans les deux cas, vos données restent sur l’ordinateur.</p></div></div>
           <p class="sum">Empreinte SHA-256 : 7DF632FE6D590F71701672C45D7C09DA34F3CEB1C1D8529895AC4FDF5ABAF3DE</p>
         </div>
         <div class="card">
@@ -989,7 +983,7 @@ body{position:relative;isolation:isolate}
           <h3><i class="hi"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M11 18.5h2"/></svg></i>Android</h3>
           <a class="btn" href="https://github.com/mailtomehome-stack/aponos/releases/latest/download/Aponos-mobile.apk" rel="noopener">Télécharger pour Android</a>
           <p class="ver">Version 1.5.91</p>
-          <p class="note" style="margin:0"><strong>À faire après l’étape 1.</strong> La copie Android se relie à Aponos installée sur votre ordinateur : sans elle, l’application mobile ne s’ouvre pas.</p>
+          <p class="note" style="margin:0"><strong>À faire après l’étape 1.</strong> La copie Android se relie à l’appli installée sur votre ordinateur : sans elle, l’application mobile ne s’ouvre pas.</p>
           <ol class="steps">
             <li><span><strong>Téléchargez</strong> le fichier depuis votre téléphone.</span></li>
             <li><span><strong>Autorisez l’installation</strong> quand Android le demande pour votre navigateur (« installer des applications inconnues »), puis confirmez.</span></li>
@@ -1006,11 +1000,11 @@ body{position:relative;isolation:isolate}
     <div class="wrap faq" style="max-width:820px">
       <div class="head"><span class="eyebrow">Questions</span><h2>Ce qu’on me demande souvent.</h2></div>
       <details><summary>C’est vraiment gratuit ?</summary><p>Oui : la distribution est gratuite sous licence d’utilisation. La gratuité n’emporte aucune cession des droits sur le logiciel.</p></details>
-      <details><summary>Pourquoi faut-il demander une licence ?</summary><p>Chaque licence est liée à un ordinateur précis : vous envoyez à l’éditeur le code de votre ordinateur, et il vous renvoie votre fichier de licence. En attendant, vous pouvez visiter Aponos avec une famille fictive. La demande se fait après l’installation, depuis l’application, qui prépare le message pour vous.</p></details>
-      <details><summary>Comment se fait la mise à jour ?</summary><p>D’un clic, tout en bas du menu. Aponos télécharge la nouvelle version, contrôle son empreinte, s’installe et se rouvre ; vos données restent en place. Rien ne se fait sans votre clic. Si un antivirus bloque l’installation, Aponos vous le dit et reste ouvert.</p></details>
+      <details><summary>Pourquoi faut-il demander une licence ?</summary><p>Chaque licence est liée à un ordinateur précis : vous envoyez à l’éditeur le code de votre ordinateur, et il vous renvoie votre fichier de licence. En attendant, vous pouvez visiter l’appli avec une famille fictive. La demande se fait après l’installation, depuis l’application, qui prépare le message pour vous.</p></details>
+      <details><summary>Comment se fait la mise à jour ?</summary><p>D’un clic, tout en bas du menu. L’appli télécharge la nouvelle version, contrôle son empreinte, s’installe et se rouvre ; vos données restent en place. Rien ne se fait sans votre clic. Si un antivirus bloque l’installation, l’appli vous le dit et reste ouverte.</p></details>
       <details><summary>Pourquoi Windows affiche-t-il un avertissement ?</summary><p>Windows se méfie des programmes récents et peu téléchargés. Selon Microsoft, la réputation d’un fichier se construit avec le nombre de téléchargements sans incident, ce qui peut prendre plusieurs semaines. Vous pouvez vérifier l’empreinte du fichier ci-dessus.</p></details>
       <details><summary>Plusieurs personnes du foyer peuvent-elles s’en servir ?</summary><p>Un compte local correspond à un foyer, qui peut compter plusieurs membres. Jusqu’à trois téléphones peuvent être associés : celui de l’administrateur, qui voit tout, et deux téléphones de membres, qui ne reçoivent qu’une copie à leur nom, sans les dépenses du foyer.</p></details>
-      <details><summary>Où sont mes données ?</summary><p>Sur votre ordinateur, dans un dossier Aponos.</p></details>
+      <details><summary>Où sont mes données ?</summary><p>Sur votre ordinateur, dans un dossier de l’appli.</p></details>
       <details><summary>Et si mon ordinateur tombe en panne, ou si j’en change ?</summary><p>Dans Paramètres › Compte, « Créer une sauvegarde » réunit vos données et vos justificatifs dans un seul fichier, protégé par un mot de passe de votre choix. Rangez-le sur une clé USB ou un disque externe : « Restaurer une sauvegarde » remet tout en place, sur le même ordinateur ou sur un autre. Vos données du moment sont mises de côté, jamais effacées. Sans ce mot de passe, personne ne peut ouvrir la sauvegarde, pas même l’éditeur. Un nouvel ordinateur demande une nouvelle licence.</p></details>
     </div>
   </section>
@@ -1020,8 +1014,8 @@ body{position:relative;isolation:isolate}
 
 <nav class="nuit" aria-label="Page commune"><div class="wrap"><a href="../"><img src="../images/icone.svg?v=4" width="54" height="54" alt=""><span><b>Les Applications de Domino</b><span>Toutes les applis</span></span></a></div></nav>
 <footer>
-  <div class="wrap row"><a class="fbrand" href="#accueil"><svg class="wm f" viewBox="-60 -60 4112 1380" role="img" aria-label="Aponos"><defs><linearGradient id="wmg2" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="5300" y2="0"><stop offset="0" class="s0"/><stop offset=".62" class="s1"/><stop offset="1" class="s2"/></linearGradient></defs><g class="lt" stroke-width="0"><path transform="translate(0.0,1000) scale(1,-1)" d="M499 124H237L195 0H16L270 702H468L722 0H541ZM455 256 368 513 282 256Z"/><path transform="translate(751.0,1000) scale(1,-1)" d="M405 566Q474 566 530.0 531.0Q586 496 618.5 431.0Q651 366 651 280Q651 194 618.5 128.5Q586 63 530.0 27.5Q474 -8 405 -8Q347 -8 302.5 16.0Q258 40 233 78V-266H62V558H233V479Q258 518 302.0 542.0Q346 566 405 566ZM354 417Q303 417 267.5 380.0Q232 343 232 279Q232 215 267.5 178.0Q303 141 354 141Q405 141 441.0 178.5Q477 216 477 280Q477 344 441.5 380.5Q406 417 354 417Z"/><path transform="translate(2095.0,1000) scale(1,-1)" d="M617 326V0H447V303Q447 359 418.0 390.0Q389 421 340 421Q291 421 262.0 390.0Q233 359 233 303V0H62V558H233V484Q259 521 303.0 542.5Q347 564 402 564Q500 564 558.5 500.5Q617 437 617 326Z"/><path transform="translate(2783.0,1000) scale(1,-1)" d="M28 279Q28 365 66.0 430.5Q104 496 170.0 531.0Q236 566 318 566Q400 566 466.0 531.0Q532 496 570.0 430.5Q608 365 608 279Q608 193 569.5 127.5Q531 62 464.5 27.0Q398 -8 316 -8Q234 -8 168.5 27.0Q103 62 65.5 127.0Q28 192 28 279ZM434 279Q434 346 400.5 382.0Q367 418 318 418Q268 418 235.0 382.5Q202 347 202 279Q202 212 234.5 176.0Q267 140 316 140Q365 140 399.5 176.0Q434 212 434 279Z"/><path transform="translate(3434.0,1000) scale(1,-1)" d="M32 183H201Q204 154 228.0 136.0Q252 118 287 118Q319 118 336.5 130.5Q354 143 354 163Q354 187 329.0 198.5Q304 210 248 224Q188 238 148.0 253.5Q108 269 79.0 302.5Q50 336 50 393Q50 441 76.5 480.5Q103 520 154.5 543.0Q206 566 277 566Q382 566 442.5 514.0Q503 462 512 376H354Q350 405 328.5 422.0Q307 439 272 439Q242 439 226.0 427.5Q210 416 210 396Q210 372 235.5 360.0Q261 348 315 336Q377 320 416.0 304.5Q455 289 484.5 254.5Q514 220 515 162Q515 113 487.5 74.5Q460 36 408.5 14.0Q357 -8 289 -8Q216 -8 159.0 17.0Q102 42 69.0 85.5Q36 129 32 183Z"/></g><path class="dsc" transform="translate(1444.0,1000) scale(1,-1)" d="M28 279Q28 365 66.0 430.5Q104 496 170.0 531.0Q236 566 318 566Q400 566 466.0 531.0Q532 496 570.0 430.5Q608 365 608 279Q608 193 569.5 127.5Q531 62 464.5 27.0Q398 -8 316 -8Q234 -8 168.5 27.0Q103 62 65.5 127.0Q28 192 28 279ZM434 279Q434 346 400.5 382.0Q367 418 318 418Q268 418 235.0 382.5Q202 347 202 279Q202 212 234.5 176.0Q267 140 316 140Q365 140 399.5 176.0Q434 212 434 279Z"/><path class="fl2" transform="translate(1611.4,602.8) rotate(-20 132.0 112.2) scale(13.20)" d="M2 14C2 6 8 2 18 3C18 12 12 17 2 14Z"/></svg></a>
-    <span>© 2026 Dominique — Aponos, éditeur et développeur.</span>
+  <div class="wrap row"><a class="fbrand" href="#accueil"><svg class="wm f" viewBox="0 -4 714 108" role="img" aria-label="Un pli d’avance"><defs><linearGradient id="PILET" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="108"><stop offset="0" style="stop-color:var(--wl0)"/><stop offset=".6" style="stop-color:var(--wl1)"/><stop offset="1" style="stop-color:var(--wl2)"/></linearGradient><linearGradient id="PIOR1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3a31c"/><stop offset="1" stop-color="#d97f0a"/></linearGradient><linearGradient id="PIOR2" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f5a81f"/><stop offset="1" stop-color="#ffd25a"/></linearGradient></defs><g fill="none" stroke="url(#PILET)" stroke-width="11.5" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(10.0 0)" d="M0 8 V46 A24 24 0 0 0 48 46 V8"/><path transform="translate(85.0 0)" d="M0 30 V70 M0 49.5 A19.5 19.5 0 0 1 39 49.5 V70"/><path transform="translate(168.0 0)" d="M0 30 V94 M20.5 29.5 A20.5 20.5 0 1 1 20.49 29.5 Z"/><path transform="translate(229.0 0)" d="M0 6 V70"/><path transform="translate(256.0 0)" d="M0 30 V70"/><path d="M256.0 11 v.01" stroke-width="15.2"/><path transform="translate(300.0 0)" d="M20.5 29.5 A20.5 20.5 0 1 1 20.49 29.5 Z M41 6 V70"/><path d="M360.5 7 C360.5 12 359.0 16 355.5 19.5"/><path transform="translate(372.0 0)" d="M20.5 29.5 A20.5 20.5 0 1 1 20.49 29.5 Z M41 30 V70"/><path transform="translate(488.0 0)" d="M20.5 29.5 A20.5 20.5 0 1 1 20.49 29.5 Z M41 30 V70"/><path transform="translate(556.0 0)" d="M0 30 V70 M0 49.5 A19.5 19.5 0 0 1 39 49.5 V70"/><path transform="translate(614.0 0)" d="M35.25 35.76 A20.5 20.5 0 1 0 35.25 64.24"/><path transform="translate(664.0 0)" d="M0.5 50 H41 M41.00 50.00 A20.5 20.5 0 1 0 31.36 67.38"/></g><path d="M432.0 44.0 L448.0 68.5" stroke="url(#PIOR1)" stroke-width="13.9" stroke-linecap="round" fill="none"/><path d="M448.0 68.5 L479.0 16.0" stroke="url(#PIOR2)" stroke-width="13.9" stroke-linecap="round" fill="none"/></svg></a>
+    <span>© 2026 Dominique — Un pli d’avance, éditeur et développeur.</span>
     <span>Captures d’écran réalisées avec des données fictives.</span>
     <span><a href="a-propos/" style="color:inherit">À propos</a> · <a href="a-propos/#mentions" style="color:inherit">Mentions légales et contact</a></span>
   </div>
