@@ -84,7 +84,7 @@ def apply_site(root, win, android):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--root', default='.')
-    ap.add_argument('--repo', default=os.environ.get('GITHUB_REPOSITORY', 'mailtomehome-stack/aponos'))
+    ap.add_argument('--repo', default=os.environ.get('GITHUB_REPOSITORY', 'mailtomehome-stack/un-pli-d-avance'))
     ap.add_argument('--dry-run', action='store_true')
     a = ap.parse_args()
     rel = json.loads(sh('gh', 'api', 'repos/%s/releases/tags/%s' % (a.repo, TAG)))
