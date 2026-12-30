@@ -2,7 +2,7 @@
 """Aligne le site sur les fichiers réellement publiés dans la version « telechargements ».
 
 Source de vérité : les fichiers de la publication GitHub, jamais la mémoire de quelqu'un.
-  - Windows : Aponos-Setup.exe -> version (ressource ProductVersion de l'exécutable), taille, empreinte SHA-256.
+  - Windows : Un-pli-d-avance-Setup.exe -> version (ressource ProductVersion de l'exécutable), taille, empreinte SHA-256.
   - Android : android-version.txt (déposé par la fabrication de l'APK) -> version.
 Écrit : version.json (clés « windows » et « android ») et les lignes correspondantes de index.html.
 Ne touche à rien d'autre. Échoue bruyamment plutôt que d'écrire une valeur douteuse. Idempotent."""
@@ -92,7 +92,7 @@ def main():
     spath = os.path.join(a.root, 'etat-publication.json')
     state = json.load(open(spath, encoding='utf-8')) if os.path.exists(spath) else {}
     win = None
-    x = assets.get('Aponos-Setup.exe')
+    x = assets.get('Un-pli-d-avance-Setup.exe')
     if x:
         st = state.get('exe') or {}
         if st.get('size') == x['size'] and st.get('updated_at') == x['updated_at'] and st.get('sha256') and st.get('version'):
